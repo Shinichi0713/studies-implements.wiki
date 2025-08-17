@@ -1,6 +1,5 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><p>とても基本的ですが重要なポイントです 😊</p>
 <p>C++でクラスを作成するときに <strong>ヘッダーファイル（<code inline="">.h</code> / <code inline="">.hpp</code>）</strong> を作る理由は <strong>「宣言と定義を分けて、再利用性・可読性・ビルド効率を高める」</strong> ためです。順を追って説明します。</p>
 <hr>
 <h2>1. 宣言と定義の分離</h2>
